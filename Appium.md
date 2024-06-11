@@ -16,3 +16,6 @@ Appium 是一個**在 Node.js 平台上編寫的 HTTP 伺服器**，其設定包
 將命令執行狀態作為 **HTTP 回應**傳回給客戶端
 
 ![](https://browserstack.wpenginepowered.com/wp-content/uploads/2022/12/Architecture-of-the-Appium-Framework-e1687765893395-700x427.png)
+
+
+![](https://browserstack.wpenginepowered.com/wp-content/uploads/2022/12/How-does-Appium-work-for-Android-e1687765949877-640x230.png)
