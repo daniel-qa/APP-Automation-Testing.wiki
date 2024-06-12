@@ -3,4 +3,4 @@
 
 ## [Appium](https://github.com/daniel-qa/APP-Automation-Testing/wiki/Appium)
 
-## [BrowserStack]
+## [BrowserStack](https://github.com/daniel-qa/APP-Automation-Testing/wiki/BrowserStack)
