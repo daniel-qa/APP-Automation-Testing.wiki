@@ -1,0 +1,33 @@
+# adb
+
+adb(Android Debug Bridge)指令是開發 Android 時常用到的工具，使用 adb 指令可對 android 裝置進行除錯、測試、檔案處理、安裝/移除 apk 等的操作，
+模擬鍵盤輸入adb shell input
+adb shell input text  " <String>"
+只能輸入AscII碼的字元
+查看手機 SDK 版本
+adb shell getprop ro.build.version.sdk
+查看手机sdk版本为28，而电脑安装的 platform-tools 是29，看来adb版本过高也不可以。
+最后重新下载个28版本即可搞定。
+查看adb server 狀態
+adb nodaemon server
+查看adb版本
+adb version
+重啟 Server
+adb kill-server
+adb start-server
+取消指定IP address之設備的adb連結
+adb disconnect <host>[:<port>] 
+連接至指定IP address之設備
+adb connect <host>[:<port>]     
+在遠端shell執行命令     	
+adb shell <command>        	       	
+
+
+備註
+1. 模擬器和真器同時只能有一個存在，不然會裝置會抓不到
+
+
+如果在多台裝置的情況下，你必須加上 -s 選擇你要連接的裝置
+(選擇usb port的功能只有mac, ubuntu等OS提供)
+adb -s "裝置所連接的usb port, id, 或ip位置" shell
+
