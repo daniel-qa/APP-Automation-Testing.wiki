@@ -1,1 +1,1 @@
-* [adb](https://github.com/daniel-qa/APP-Automation-Testing/wiki/adb)
+## [adb](https://github.com/daniel-qa/APP-Automation-Testing/wiki/adb)
