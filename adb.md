@@ -41,11 +41,13 @@ adb nodaemon server
 adb version
 ```
 
-* 重啟 Server
+* **重啟 Server**
 
+```
 adb kill-server
 
 adb start-server
+```
 
 * 取消指定IP address之設備的adb連結
 
