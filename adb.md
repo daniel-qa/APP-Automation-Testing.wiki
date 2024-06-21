@@ -2,6 +2,8 @@
 
 [#1](https://medium.com/@newpage0720/%E9%81%A0%E7%AB%AF%E6%8E%A7%E5%88%B6android%E6%89%8B%E6%A9%9F%E9%97%9C%E9%8D%B5-adb%E7%B0%A1%E4%BB%8B%E8%88%87%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4-2365bbc2b67a)
 
+* [知識](https://github.com/daniel-qa/APP-Automation-Testing/wiki/ADB%E7%9F%A5%E8%AD%98)
+
 **adb(Android Debug Bridge)**指令是開發 **Android** 時常用到的工具，使用 adb 指令可對 android 裝置進行**除錯、測試、檔案處理、安裝/移除 apk** 等的操作，
 
 * **查詢已連接的裝置**
