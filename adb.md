@@ -8,6 +8,13 @@
 adb devices
 ```
 
+* **通過 USB 連接裝置**
+
+```
+adb usb
+```
+
+
 * **模擬鍵盤輸入** adb shell input
 
 ```
