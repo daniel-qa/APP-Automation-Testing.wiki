@@ -37,7 +37,7 @@ adb shell getprop ro.build.version.sdk
 adb nodaemon server
 ```
 
-這個指令的主要作用是啟動 ADB 服務，但不會將其作為守護進程運行。這意味著 ADB 服務會在前台運行，並且可以看到更多的診斷輸出。
+這個指令的主要作用是啟動 ADB 服務，但不會將其作為守護進程運行。這意味著 ADB 服務會在前台運行，可以**看到更多的診斷輸出**。
 (但要先 kill Server, 再執行)
 
 * **查看adb版本**
