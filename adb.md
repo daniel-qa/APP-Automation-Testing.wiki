@@ -2,6 +2,12 @@
 
 **adb(Android Debug Bridge)**指令是開發 **Android** 時常用到的工具，使用 adb 指令可對 android 裝置進行**除錯、測試、檔案處理、安裝/移除 apk** 等的操作，
 
+* **查詢已連接的裝置**
+
+```
+adb devices
+```
+
 * **模擬鍵盤輸入** adb shell input
 
 ```
