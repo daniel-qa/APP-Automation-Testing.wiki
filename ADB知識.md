@@ -6,4 +6,4 @@
 
 **client端**: **在電腦上，就是shell命令，負責發送adb指令給adb server**，發送指令時，會先檢測電腦上有沒有啟動Server，如果沒有Server，則自動啟動一個Server，然後將指令發送到Server，但不會關心指令發送過去以後會怎樣。
 
-**server端**:**在電腦上，預設是5037 port，負責管理(循環監聽)adb client 端與 daemon端之間的連接狀況與訊息傳輸**，會依偵測的每個設備狀況，顯示offline、online、bootloader或recovery狀態，例如offline是Server發現了一個設備，但是不能成功連接到Daemon。
+**server端**:**在電腦上，預設是5037 port，負責管理(循環監聽)adb client 端與 daemon端之間的連接狀況與訊息傳輸**，會依偵測的每個設備狀況，**顯示offline、online、bootloader或recovery狀態**，例如offline是Server發現了一個設備，但是不能成功連接到Daemon。
