@@ -18,7 +18,7 @@ adb usb
 * **模擬鍵盤輸入** adb shell input
 
 ```
-adb shell input text  " <String>"
+adb shell input text  "your_text_here"
 ```
 
 只能輸入AscII碼的字元
