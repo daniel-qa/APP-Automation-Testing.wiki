@@ -2,7 +2,7 @@
 
 ## 基本知識-ADB的Client端與Server端
 
-ADB分**電腦上的adb client** 和 **adb server**，以及 **Android手機(虛擬機或實體機)上的adb daemon(adbd)**。
+**ADB分電腦上的adb client** 和 **adb server**，以及 **Android手機(虛擬機或實體機)上的adb daemon(adbd)**。
 
 **client端**: **在電腦上，就是shell命令，負責發送adb指令給adb server**，發送指令時，會先檢測電腦上有沒有啟動Server，如果沒有Server，則自動啟動一個Server，然後將指令發送到Server，但不會關心指令發送過去以後會怎樣。
 
