@@ -9,3 +9,5 @@
 **server端**:**在電腦上，預設是5037 port，負責管理(循環監聽)adb client 端與 daemon端之間的連接狀況與訊息傳輸**，會依偵測的每個設備狀況，**顯示offline、online、bootloader或recovery狀態**，例如offline是Server發現了一個設備，但是不能成功連接到Daemon。
 
 **daemon端**:**在Android手機的上，預設是5555–5585 port，負責接收與執行adb命令**
+
+![](https://github.com/daniel-qa/APP-Automation-Testing/blob/master/PIC/ADB_%E8%A3%9D%E7%BD%AE%E6%9E%B6%E6%A7%8B.webp)
