@@ -4,7 +4,9 @@
 
 * **模擬鍵盤輸入** adb shell input
 
+```
 adb shell input text  " <String>"
+```
 
 只能輸入AscII碼的字元
 
