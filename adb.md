@@ -22,9 +22,11 @@ adb shell getprop ro.build.version.sdk
 
 adb nodaemon server
 
-* 查看adb版本
+* **查看adb版本**
 
+```
 adb version
+```
 
 * 重啟 Server
 
