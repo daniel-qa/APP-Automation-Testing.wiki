@@ -26,6 +26,11 @@ adb devices
 
  使用 **adb pull 和 adb push** 可以從設備上拉取文件或將文件推送到設備，確保文件操作正常。
 
+```
+adb push cindy.apk /system/app/
+```
+
+
 * 驗證應用啟動：
 
  使用 **adb shell am start** 命令確保能夠正確啟動指定的應用程式或 Activity。
