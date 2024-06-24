@@ -11,7 +11,7 @@
 ```
 adb devices
 ```
-* 使用 adb shell 進入設備的 shell 環境後，可以使用基本的 Unix 命令來查看目錄內容。
+* 使用 **adb shell** 進入設備的 shell 環境後，可以使用基本的 Unix 命令來查看目錄內容。
 
 * 驗證應用安裝：
 
