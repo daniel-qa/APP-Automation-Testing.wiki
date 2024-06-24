@@ -13,6 +13,10 @@ adb devices
 ```
 * 使用 **adb shell** 進入設備的 shell 環境後，可以使用基本的 Unix 命令來查看目錄內容。
 
+```
+adb shell ls -l
+```
+
 * 驗證應用安裝：
 
  使用 adb shell pm list packages 可以列出已安裝的應用程式包名，確認應用是否成功安裝到設備。
